@@ -1112,6 +1112,57 @@
           "company": "Clara"
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "launches": [
+        {
+          "company": "Ora",
+          "launch_name": "Ora — infrastructure to make the web usable and transactable by AI agents",
+          "score": 8,
+          "assessable": true,
+          "url": "https://siliconangle.com/2026/12/02/ora-launches-with-75m-to-build-the-internet-for-ai-agents"
+        },
+        {
+          "company": "Cognition",
+          "launch_name": "Devin in AWS Transform",
+          "score": 8,
+          "assessable": true,
+          "url": "https://press.aboutamazon.com/aws/2026/12/cognition-launches-devin-in-aws-transform-to-help-enterprises-modernize-more-software-at-scale"
+        },
+        {
+          "company": "Emergent",
+          "launch_name": "Emergent Ads Agent (Google Ads AI agent)",
+          "score": 7,
+          "assessable": true,
+          "url": "https://sg.finance.yahoo.com/news/emergent-google-bring-ai-run-080000344.html"
+        },
+        {
+          "company": "Netomi",
+          "launch_name": "Agentic Digital Experience (ADX) Studio, built with OpenAI",
+          "score": 6,
+          "assessable": true,
+          "url": "https://www.morningstar.com/news/business-wire/20261201730324/netomi-launches-agentic-digital-experience-studio-with-openai"
+        },
+        {
+          "company": "Akamai Technologies",
+          "launch_name": "Akamai Agent Security (with Akamai Workforce Protector, formerly LayerX)",
+          "score": 5,
+          "assessable": true,
+          "url": "https://www.ir.akamai.com/news-releases/news-release-details/akamai-helps-safeguard-enterprise-ai-agents-new-agent-security"
+        }
+      ],
+      "funding": [
+        {
+          "company": "Cognition"
+        },
+        {
+          "company": "Aries Global"
+        },
+        {
+          "company": "KERNEL"
+        }
+      ]
     }
   ]
 }

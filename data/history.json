@@ -1163,6 +1163,57 @@
           "company": "KERNEL"
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "launches": [
+        {
+          "company": "Concept",
+          "launch_name": "Operator — the company-aligned AI agent",
+          "score": 8,
+          "assessable": true,
+          "url": "https://www.businesswire.com/news/home/20261208948158/en/Concept-Raises-%2418-Million-Led-by-Andreessen-Horowitz-to-Build-Company-Aligned-AI-Agents"
+        },
+        {
+          "company": "Kora Security",
+          "launch_name": "Kora — stealth exit and $20M seed, \"the first applied AI partner for security teams\"",
+          "score": 8,
+          "assessable": true,
+          "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding"
+        },
+        {
+          "company": "Canva",
+          "launch_name": "Canva Enterprise — governed design and content platform",
+          "score": 8,
+          "assessable": true,
+          "url": "https://www.canva.com/newsroom/news/canva-enterprise"
+        },
+        {
+          "company": "Narrative",
+          "launch_name": "Narrative — AI 'judgement layer' for risk and compliance",
+          "score": 7,
+          "assessable": true,
+          "url": "https://dealroom.co/news/179414-ai-compliance-startup-narrative-exits-stealth-with-30m"
+        },
+        {
+          "company": "Mondrio",
+          "launch_name": "Pricing Studio and Deal Engine (GA)",
+          "score": 6,
+          "assessable": true,
+          "url": "https://www.globenewswire.com/news-release/2026/12/09/3418171/0/en/mondrio-launches-agentic-pricing-management-platform-connecting-pricing-strategy-to-every-deal.html"
+        }
+      ],
+      "funding": [
+        {
+          "company": "Hercules"
+        },
+        {
+          "company": "Conduct"
+        },
+        {
+          "company": "Brain Co."
+        }
+      ]
     }
   ]
 }
